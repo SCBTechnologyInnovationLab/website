@@ -80,6 +80,58 @@ const newsEntries: readonly EditorialEntry[] = [
 ];
 const blogEntries: readonly EditorialEntry[] = [
   {
+    "slug": "when-the-nearest-gene-is-not-the-target",
+    "title": "Past the nearest gene",
+    "date": "2026-11-30",
+    "summary": "A map of human coronary arteries shows why an open enhancer, a DNA contact and a change in gene expression are three different kinds of evidence.",
+    "status": "published",
+    "image": {
+      "src": "/blog-images/when-the-nearest-gene-is-not-the-target.svg",
+      "alt": "A red arc links an enhancer to a distant gene, passing over a nearer gene on the same stretch of DNA. Conceptual illustration, not experimental data.",
+      "width": 600,
+      "height": 600
+    },
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A disease-associated variant lands between genes. Which gene should we test? The nearest one is an obvious starting point, but a stretch of DNA that looks distant on a genome browser can sit next to a promoter in the nucleus. Even then, contact is not the same as control. A new map of human coronary arteries makes it possible to see the difference at a specific locus."
+      },
+      {
+        "type": "paragraph",
+        "text": "In a Nature paper published on November 25, 2026, Amrute, Lee, Eres and colleagues measured RNA and chromatin accessibility together in 126,804 nuclei from coronary arteries of 44 people. That gave them a way to ask in which cell types each candidate regulatory region was accessible. In a separate assay, they mapped DNA contacts by Hi-C across 15 coronary artery samples. The two measurements answer different questions: which cells have access to a region, and which stretches of DNA tend to come close together."
+      },
+      {
+        "type": "link",
+        "text": "Read the study in Nature (Figs. 1 and 5)",
+        "href": "https://www.nature.com/articles/s41586-026-11275-z"
+      },
+      {
+        "type": "heading",
+        "text": "An open region is not a wiring diagram"
+      },
+      {
+        "type": "paragraph",
+        "text": "The region containing the coronary artery disease-associated variant rs9876658 was accessible in smooth muscle cells, endothelial cells and fibroblasts. AMOTL2 was not the closest gene. The artery contact map linked the region to its promoter, and a follow-up contact assay detected that link in cultured smooth muscle cells but not in the endothelial cells tested."
+      },
+      {
+        "type": "paragraph",
+        "text": "The authors then used CRISPR interference to quiet the region. AMOTL2 RNA fell in smooth muscle cells, but not in the endothelial cells. Direct repression at the AMOTL2 promoter reduced its RNA in both, showing that AMOTL2 could be repressed in the endothelial cells. In a separate experiment, reducing AMOTL2 in smooth muscle cells lowered contractile markers and increased proliferation."
+      },
+      {
+        "type": "heading",
+        "text": "The region is implicated. What about the variant?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Silencing a region can tell us that it helps regulate a gene. It cannot tell us whether changing a single letter in that region has the same effect, or whether the physical contact is what makes regulation possible. The artery-wide contact map also mixes cell types. The cell-specific result at AMOTL2 comes from follow-up in cultured cells, not from measuring the contact in each nucleus in the tissue."
+      },
+      {
+        "type": "paragraph",
+        "text": "For us, that makes AMOTL2 a useful example of what a map can deliver: a specific region, a target gene and the cell type in which to test the link. The next question is whether the two versions of the variant change AMOTL2 expression in otherwise matched smooth muscle cells, and whether the difference tracks with the contact. A good map gets us to that experiment without mistaking proximity for an answer."
+      }
+    ]
+  },
+  {
     "slug": "same-guide-different-edit",
     "title": "Same guide, different edit",
     "date": "2026-11-19",

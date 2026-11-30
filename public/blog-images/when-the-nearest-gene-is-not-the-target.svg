@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="title desc">
+<title id="title">The distant target</title>
+<desc id="desc">A red loop connects an upstream enhancer to a distant gene while bypassing a nearer gene. A conceptual diagram, not data.</desc>
+<rect width="600" height="600" fill="#f5f3ed"/>
+<circle cx="300" cy="300" r="245" fill="#eae7df"/>
+<g fill="none" stroke="#191c1a" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112 363h378" stroke-width="6"/>
+<path d="M255 363h55m-28 0v-30h35l-12-12m12 12-12 12" stroke-width="6"/>
+<path d="M120 387h84m34 0h84m38 0h115" stroke-width="3" opacity=".24"/>
+</g>
+<path d="M158 344C158 142 428 142 428 344" fill="none" stroke="#cf4536" stroke-width="9" stroke-linecap="round"/>
+<rect x="138" y="348" width="40" height="30" rx="6" fill="#cf4536"/>
+<path d="M411 363h62m-45 0v-32h42l-13-13m13 13-13 13" fill="none" stroke="#7b342e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="428" cy="345" r="9" fill="#cf4536" stroke="#f5f3ed" stroke-width="3"/>
+</svg>
