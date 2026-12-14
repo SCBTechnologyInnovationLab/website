@@ -40,6 +40,34 @@ export interface EditorialEntry {
  */
 const newsEntries: readonly EditorialEntry[] = [
   {
+    "slug": "nygc-innovation-discovery-award-2026",
+    "title": "Ivan Raimondi wins NYGC’s Innovation & Discovery Award",
+    "date": "2026-12-14",
+    "summary": "The New York Genome Center named Ivan Raimondi a winner of its 2026 Innovation & Discovery Award.",
+    "status": "published",
+    "image": {
+      "src": "/news-images/nygc-innovation-discovery-award-2026.webp",
+      "alt": "The New York Genome Center award ceremony, with Ivan Raimondi’s portrait and the 2026 Innovation & Discovery Award announcement projected on screen.",
+      "width": 1542,
+      "height": 2048
+    },
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "We’re proud to share that Ivan Raimondi received the New York Genome Center’s 2026 Innovation & Discovery Award."
+      },
+      {
+        "type": "paragraph",
+        "text": "Thank you to the New York Genome Center for this recognition, and to the colleagues and collaborators who help us turn new ideas into tools for genomic research."
+      },
+      {
+        "type": "link",
+        "text": "New York Genome Center",
+        "href": "https://www.nygenome.org/"
+      }
+    ]
+  },
+  {
     slug: "dnd-seq-nyu-isg-nano-seminar-2026",
     title: "We share D&D-seq at NYU’s ISG Nano Seminar",
     date: "2026-10-29",
