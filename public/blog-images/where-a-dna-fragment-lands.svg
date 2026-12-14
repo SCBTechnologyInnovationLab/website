@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+<title id="title">Where a DNA fragment lands</title>
+<desc id="desc">Two conceptual views of the same stretch of DNA. The red nucleosome is shifted to the right of the dark nucleosome, and the aligned fragment stacks below shift with it.</desc>
+<rect width="600" height="600" fill="#f5f3ed"/>
+<path d="M140 122v360m80-360v360m80-360v360m80-360v360m80-360v360" fill="none" stroke="#eae7df" stroke-width="2"/>
+<g fill="none" stroke="#191c1a" stroke-width="3" stroke-linecap="round">
+<path d="M120 174h360M120 351h360"/>
+<path d="M135 168v12m55-12v12m55-12v12m55-12v12m55-12v12m55-12v12m55-12v12m-330 165v12m55-12v12m55-12v12m55-12v12m55-12v12m55-12v12m55-12v12"/>
+</g>
+<g stroke-width="4">
+<circle cx="243" cy="174" r="43" fill="#eae7df" stroke="#191c1a"/>
+<circle cx="349" cy="351" r="43" fill="#f2d9d2" stroke="#cf4536"/>
+<path d="M202 178c12-23 31-31 55-27 28 5 35 22 15 39-19 17-46 15-71 5" fill="none" stroke="#191c1a" stroke-linecap="round"/>
+<path d="M308 355c12-23 31-31 55-27 28 5 35 22 15 39-19 17-46 15-71 5" fill="none" stroke="#cf4536" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke-width="7" stroke-linecap="round">
+<path d="M172 238h147m-160 19h145m-124 19h137" stroke="#191c1a"/>
+<path d="M280 415h147m-158 19h145m-125 19h137" stroke="#cf4536"/>
+</g>
+<path d="M243 218v73m106 104v73" fill="none" stroke="#7b342e" stroke-width="2" stroke-dasharray="3 6" opacity=".65"/>
+</svg>

@@ -80,6 +80,62 @@ const newsEntries: readonly EditorialEntry[] = [
 ];
 const blogEntries: readonly EditorialEntry[] = [
   {
+    "slug": "where-a-dna-fragment-lands",
+    "title": "Where a DNA fragment lands",
+    "date": "2026-12-14",
+    "summary": "Nearby nucleosome positions leave different footprints in plasma DNA. We look at what those footprints can tell us, and what still has to be measured.",
+    "status": "published",
+    "image": {
+      "src": "/blog-images/where-a-dna-fragment-lands.svg",
+      "alt": "Conceptual illustration of two offset nucleosome positions on the same genomic interval, with separate stacks of aligned DNA fragments underneath.",
+      "width": 600,
+      "height": 600
+    },
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Two DNA fragments in plasma can be the same length and still tell different stories. One spans a position normally protected by a nucleosome; the other starts a little farther along and misses it. If we reduce those reads to a length histogram, that difference disappears. An October 2026 preprint by Ou and colleagues asks what we can learn by keeping the positions."
+      },
+      {
+        "type": "link",
+        "text": "Read Ou et al. (bioRxiv preprint, Figs. 1 and 5)",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733833/"
+      },
+      {
+        "type": "heading",
+        "text": "Two positions, one stretch of DNA"
+      },
+      {
+        "type": "paragraph",
+        "text": "The authors first used antibody-based profiling of cell-free chromatin from patients with prostate cancer. They identified 35,120 genomic regions where nucleosomes carrying H3K4me2 and H3K9me3 tended to occupy different positions. Those marks are commonly associated with active and repressed chromatin, respectively. The useful observation was not simply that a mark appeared somewhere in a region. It was that the centers of protected DNA occupied reproducibly offset positions within that region."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ordinary cell-free DNA sequencing does not tell us which histone mark an individual fragment carried. But once the two positions are known, we can ask where aligned fragments tend to span protected DNA. A change in relative protection across many molecules can provide an indirect readout of chromatin state, without assigning a mark to any single molecule."
+      },
+      {
+        "type": "heading",
+        "text": "What the classification result does and does not show"
+      },
+      {
+        "type": "paragraph",
+        "text": "In targeted sequencing data, a model using 50 of those positions distinguished samples with estimated tumor fractions of at least 3% from those with a reference estimate of zero. The reported AUC was 0.91 in held-out prostate cancer samples and 0.93 and 0.96 in breast and lung datasets, respectively, after refitting the model for each cancer type. In the prostate analysis, however, the AUC was 0.58 when the comparison was restricted to samples with 3–10% tumor fraction versus zero. The 3% boundary defines a comparison; it is not a detection limit or evidence that the approach works for minimal residual disease."
+      },
+      {
+        "type": "heading",
+        "text": "What we would compare first"
+      },
+      {
+        "type": "paragraph",
+        "text": "If an assay adds a new measurement at the ends of plasma DNA fragments, we would first compare it with what ordinary alignment already tells us: where each fragment starts and stops, its length, and which positions it spans. We would make the comparison on the same eligible fragments, with similar local coverage, and report how many fragments qualified for both measurements. Otherwise a cleaner-looking signal might come from analyzing a different set of molecules."
+      },
+      {
+        "type": "paragraph",
+        "text": "The question we would take to the bench is simple: among fragments of similar length from the same region, does the new measurement still separate samples? If it does, we have a reason to test it in independent specimens. If it does not, the coordinates may already explain what we see."
+      }
+    ]
+  },
+  {
     "slug": "when-the-nearest-gene-is-not-the-target",
     "title": "Past the nearest gene",
     "date": "2026-11-30",
